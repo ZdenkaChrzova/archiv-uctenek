@@ -1,18 +1,19 @@
 {
-  "version": "3.1.0",
+  "version": "3.2.0",
   "date": "2026-11-28",
-  "title": "Kompaktní přehled a upozornění",
+  "title": "Doklady na prvním místě a světlejší tmavý režim",
   "changes": [
-    "Přehled archivu je kompaktní, bez vodorovného posouvání; na mobilu zobrazuje údaje v mřížce 2 × 2.",
-    "Počet a popisek končících záruk používají hodnotu nastavenou ve Správě v části Upozornění na záruky.",
-    "Na úvodní obrazovku se vrátil přehled aktivních reklamací spolu s končícími zárukami.",
-    "Karty upozornění otevřou odpovídající část obrazovky Termíny."
+    "Uložené doklady jsou na Přehledu umístěné hned pod tlačítkem Přidat nový doklad.",
+    "Pozornost je nový klidný jednořádkový souhrn záruk a reklamací.",
+    "Přehled archivu je zmenšený na kompaktní lištu bez duplicitního údaje o končících zárukách.",
+    "Na obrazovce Termíny je doplněno tlačítko Zpět.",
+    "Spodní navigace má čtyři položky: Přehled, Přidat, Termíny a Správa.",
+    "Tmavý režim používá světlejší antracitové plochy, měkčí kontrast a světlejší petrolejové ovládací prvky."
   ],
   "history": [
-    {"version":"3.1.0","date":"2026-11-28","changes":["Kompaktní statistiky 2 × 2 bez posouvání.","Dynamická hranice končících záruk.","Návrat reklamací na Přehled."]},
-    {"version":"3.0.3","date":"2026-11-28","changes":["Opraveno vykreslení karet dokladů."]},
-    {"version":"3.0.1","date":"2026-11-28","changes":["Doplněna navigace Zpět a seznam dokladů."]},
-    {"version":"3.0.0","date":"2026-11-28","changes":["Nová navigační architektura aplikace."]},
+    {"version":"3.2.0","date":"2026-11-28","changes":["Doklady přesunuty nahoru.","Kompaktní Pozornost a Archiv.","Zpět z Termínů.","Světlejší tmavý režim."]},
+    {"version":"3.1.0","date":"2026-11-28","changes":["Dynamické upozornění na záruky a návrat reklamací."]},
+    {"version":"3.0.3","date":"2026-11-28","changes":["Opraveno vykreslení dokladů."]},
     {"version":"2.7.7","date":"2026-11-06","changes":["Sjednocení vzhledu aplikace."]}
   ]
 }

@@ -440,6 +440,37 @@ body{background:var(--bg)}
 <dialog id="releaseHistoryDialog" class="detail-dialog update-dialog"><div class="detail-head"><h2>Co je nového</h2><button class="detail-close" id="closeReleaseHistory" type="button" aria-label="Zavřít">✕</button></div><div class="detail-content"><div class="release-history" id="releaseHistoryList"></div><p class="release-copyright">Archiv účtenek · verze 3.0.0<br>© 2026 Zdeňka Chrzová</p></div></dialog>
 <button class="back-top" id="backTop" type="button" aria-label="Zpět nahoru" hidden>↑</button>
 <script>
+(function(){
+function initV3(){
+ const app=document.querySelector('.app'),footer=app.querySelector('footer');
+ const update=document.getElementById('updateNotice'),quick=document.querySelector('.quick-panel'),complaints=document.querySelector('.complaint-panel'),archive=document.querySelector('.archive-panel'),storage=document.querySelector('.storage-panel'),form=document.getElementById('formPanel');
+ const archiveDashboard=document.getElementById('archiveDashboard'),documentsPanel=document.getElementById('documentsPanel'),backup=document.querySelector('.backup-actions'),backupStatus=document.querySelector('.backup-status-wrap'),theme=document.querySelector('.theme-picker');
+ const makeView=(id,title,sub)=>{const v=document.createElement('section');v.id='view-'+id;v.className='v3-view v3-shell v3-'+id;v.hidden=id!=='overview';v.innerHTML=`<div class="v3-page-head"><div><h2>${title}</h2><p>${sub}</p></div></div>`;app.insertBefore(v,footer);return v};
+ const overview=makeView('overview','Přehled','To důležité z archivu na jednom místě');
+ const documents=makeView('documents','Doklady','Vyhledávání, filtry a celý archiv');
+ const terms=makeView('terms','Termíny','Záruky a aktivní reklamace');
+ const management=makeView('management','Správa','Zálohy, úložiště, vzhled a aplikace');
+ const updateSlot=document.createElement('div');updateSlot.className='v3-update-slot';overview.append(updateSlot);updateSlot.append(update);
+ const overviewAction=document.createElement('section');overviewAction.className='panel';overviewAction.innerHTML='<button class="add-document-hero" id="v3OverviewAdd" type="button"><span class="add-icon" aria-hidden="true">＋</span><span><strong>Přidat nový doklad</strong><small>Vyfotit účtenku nebo vybrat fotografii či PDF</small></span><span class="add-arrow" aria-hidden="true">›</span></button>';overview.append(overviewAction);
+ const stats=document.createElement('section');stats.className='panel v3-overview-stats';stats.innerHTML='<div class="section-head"><h2>Přehled archivu</h2></div>';stats.append(archiveDashboard);archiveDashboard.hidden=false;overview.append(stats);
+ terms.append(quick,complaints);
+ quick.querySelector('.add-document-hero')?.remove();
+ document.getElementById('warrantyPanel').hidden=false;document.getElementById('toggleWarrantyPanel').setAttribute('aria-expanded','true');
+ document.getElementById('complaintsPanel').hidden=false;document.getElementById('toggleComplaintsPanel').setAttribute('aria-expanded','true');
+ documents.append(archive);document.getElementById('toggleArchivePanel')?.remove();document.getElementById('toggleDocumentsPanel')?.remove();documentsPanel.hidden=false;
+ const grid=document.createElement('div');grid.className='v3-settings-grid';management.append(grid);
+ const appearance=document.createElement('section');appearance.className='v3-settings-card';appearance.innerHTML='<h3>Vzhled</h3><p>Barevný režim aplikace</p><div class="v3-theme-row"></div>';appearance.querySelector('.v3-theme-row').append(theme);grid.append(appearance);
+ const data=document.createElement('section');data.className='v3-settings-card';data.innerHTML='<h3>Data a zálohování</h3><p>Export, import a odstraněné doklady</p>';data.append(backup,backupStatus);grid.append(data);
+ const store=document.createElement('section');store.className='v3-settings-card';store.innerHTML='<h3>Úložiště a kontrola</h3><p>Velikost příloh a stav archivu</p>';store.append(storage);grid.append(store);
+ const about=document.createElement('section');about.className='v3-settings-card v3-about';about.innerHTML='<h3>Aplikace</h3><p><strong>Archiv účtenek</strong><br>Verze 3.0.0<br>© 2026 Zdeňka Chrzová</p><button class="btn secondary" id="v3ReleaseHistory" type="button">Co je nového</button>';grid.append(about);management.append(footer);
+ function showView(name){if(name==='add'){form.hidden=false;form.scrollIntoView({behavior:'smooth',block:'start'});return}form.hidden=true;document.querySelectorAll('.v3-view').forEach(v=>v.hidden=v.id!=='view-'+name);document.querySelectorAll('.v3-nav-btn').forEach(b=>b.classList.toggle('active',b.dataset.view===name));if(name==='management'&&!document.getElementById('storageContent').hidden&&typeof updateStorageInfo==='function')updateStorageInfo();scrollTo({top:0,behavior:'smooth'})}
+ document.querySelectorAll('.v3-nav-btn').forEach(b=>b.addEventListener('click',()=>showView(b.dataset.view)));
+ document.getElementById('openManagement').addEventListener('click',()=>showView('management'));document.getElementById('v3OverviewAdd').addEventListener('click',()=>showView('add'));document.getElementById('v3ReleaseHistory').addEventListener('click',()=>document.getElementById('openReleaseHistory').click());window.v3ShowView=showView;
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initV3,{once:true});else initV3();
+})();
+</script>
+<script>
 const DB='receipt-archive-db', STORE='receipts'; let db, editingId=null, deleteId=null, currentAttachment=null, currentAttachments=[], detailId=null, detailUrl=null, lastDeletedId=null, undoTimer=null;
 const $=id=>document.getElementById(id);const THEME_KEY='receiptArchiveTheme';function applyTheme(mode){const value=['light','dark','system'].includes(mode)?mode:'system',systemDark=matchMedia('(prefers-color-scheme: dark)').matches,effective=value==='system'?(systemDark?'dark':'light'):value;document.documentElement.dataset.theme=effective;document.documentElement.dataset.themeChoice=value;localStorage.setItem(THEME_KEY,value);if($('themeMode'))$('themeMode').value=value;document.querySelector('meta[name="theme-color"]')?.setAttribute('content',effective==='dark'?'#15211f':'#0f766e')}applyTheme(localStorage.getItem(THEME_KEY)||'system');addEventListener('DOMContentLoaded',()=>{if($('themeMode')){$('themeMode').value=localStorage.getItem(THEME_KEY)||'system';$('themeMode').onchange=e=>applyTheme(e.target.value)}});matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change',()=>{if((localStorage.getItem(THEME_KEY)||'system')==='system')applyTheme('system')});
 

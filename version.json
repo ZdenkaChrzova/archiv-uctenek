@@ -1,35 +1,16 @@
 {
-  "version": "3.0.1",
+  "version": "3.0.2",
   "date": "2026-11-28",
-  "title": "Doplnění návratu a seznamu dokladů",
+  "title": "Obnovení obsahu seznamu dokladů",
   "changes": [
-    "Na obrazovce Správa je nové tlačítko Zpět, které vrátí uživatele na Přehled.",
-    "Na úvodní obrazovku Přehled se vrátil seznam uložených dokladů včetně vyhledávání, filtrů a řazení.",
-    "Položka Doklady ve spodní navigaci otevře seznam dokladů na úvodní obrazovce."
+    "Po přesunutí seznamu na úvodní obrazovku se doklady z databáze znovu vykreslí.",
+    "Skupiny Aktivní doklady a Expirované doklady obnoví svůj uložený stav a zobrazí obsah.",
+    "Zachováno tlačítko Zpět ze Správy a kompletní navigace verze 3.0.1."
   ],
   "history": [
-    {
-      "version": "3.0.1",
-      "date": "2026-11-28",
-      "changes": [
-        "Doplněna navigace Zpět ze Správy.",
-        "Obnoven seznam uložených dokladů na Přehledu.",
-        "Opravena navigace Doklady."
-      ]
-    },
-    {
-      "version": "3.0.0",
-      "date": "2026-11-28",
-      "changes": [
-        "Nová navigační architektura aplikace.",
-        "Samostatné části Přehled, Doklady, Termíny a Správa.",
-        "Přesunutí záloh, Koše, úložiště, vzhledu a verzí do Správy."
-      ]
-    },
-    {
-      "version": "2.7.7",
-      "date": "2026-11-06",
-      "changes": ["Sjednocení světlého, tmavého a systémového režimu."]
-    }
+    {"version":"3.0.2","date":"2026-11-28","changes":["Opraveno prázdné zobrazení Aktivních a Expirovaných dokladů.","Doplněno opakované vykreslení po sestavení nového rozhraní."]},
+    {"version":"3.0.1","date":"2026-11-28","changes":["Doplněna navigace Zpět ze Správy.","Obnoven seznam dokladů na Přehledu."]},
+    {"version":"3.0.0","date":"2026-11-28","changes":["Nová navigační architektura aplikace."]},
+    {"version":"2.7.7","date":"2026-11-06","changes":["Sjednocení světlého, tmavého a systémového režimu."]}
   ]
 }

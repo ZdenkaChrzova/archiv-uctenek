@@ -1,29 +1,35 @@
 {
-  "version": "3.0.0",
+  "version": "3.0.1",
   "date": "2026-11-28",
-  "title": "Nové přehledné rozhraní",
+  "title": "Doplnění návratu a seznamu dokladů",
   "changes": [
-    "Hlavní obrazovka byla rozdělena na Přehled, Doklady, Termíny a Správu.",
-    "Zálohování, Koš, úložiště, vzhled a informace o verzi jsou nově na obrazovce Správa.",
-    "Na mobilu je dostupná pevná spodní navigace s rychlým přidáním dokladu.",
-    "Stávající doklady, přílohy, OCR, záruky a reklamace zůstávají zachované."
+    "Na obrazovce Správa je nové tlačítko Zpět, které vrátí uživatele na Přehled.",
+    "Na úvodní obrazovku Přehled se vrátil seznam uložených dokladů včetně vyhledávání, filtrů a řazení.",
+    "Položka Doklady ve spodní navigaci otevře seznam dokladů na úvodní obrazovce."
   ],
   "history": [
+    {
+      "version": "3.0.1",
+      "date": "2026-11-28",
+      "changes": [
+        "Doplněna navigace Zpět ze Správy.",
+        "Obnoven seznam uložených dokladů na Přehledu.",
+        "Opravena navigace Doklady."
+      ]
+    },
     {
       "version": "3.0.0",
       "date": "2026-11-28",
       "changes": [
         "Nová navigační architektura aplikace.",
-        "Samostatné obrazovky Přehled, Doklady, Termíny a Správa.",
+        "Samostatné části Přehled, Doklady, Termíny a Správa.",
         "Přesunutí záloh, Koše, úložiště, vzhledu a verzí do Správy."
       ]
     },
     {
       "version": "2.7.7",
       "date": "2026-11-06",
-      "changes": [
-        "Sjednocení světlého, tmavého a systémového režimu."
-      ]
+      "changes": ["Sjednocení světlého, tmavého a systémového režimu."]
     }
   ]
 }

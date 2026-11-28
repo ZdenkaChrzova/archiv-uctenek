@@ -1,5 +1,5 @@
 {
- "version":"3.2.1","date":"2026-11-28","title":"Sjednocení obrazovek a přehlednější Správa",
- "changes":["Sjednocené šířky a vycentrování kontejnerů na Přehledu, Termínech a ve Správě.","Nadpisy Termíny a Správa jsou vlevo, tlačítko Zpět vpravo.","Upozornění na záruky je samostatně nad Data a zálohování.","Volba vzhledu je kompaktní jednořádková karta.","Odstraněna duplicitní informace o aplikaci a tlačítko Co je nového."],
- "history":[{"version":"3.2.1","date":"2026-11-28","changes":["Sjednocení rozměrů.","Nové záhlaví obrazovek.","Přeuspořádání Správy.","Odstranění duplicit aplikace."]},{"version":"3.2.0","date":"2026-11-28","changes":["Doklady přesunuty nahoru.","Světlejší tmavý režim."]},{"version":"3.1.0","date":"2026-11-28","changes":["Dynamické upozornění na záruky a reklamace."]}]
+ "version":"3.3.0","date":"2026-11-28","title":"Čistší úvod a dynamické souhrny filtrů",
+ "changes":["Odstraněn nadbytečný nadpis Přehled z úvodní obrazovky.","Claim To důležité z archivu na jednom místě je přesunut do zeleného záhlaví.","Karta Aplikace ve Správě má přehlednější uspořádání.","Aktivní a expirované doklady zobrazují dynamický počet a celkovou cenu odpovídající právě použitým filtrům."],
+ "history":[{"version":"3.3.0","date":"2026-11-28","changes":["Čistší úvodní obrazovka.","Uhlazená karta Aplikace.","Dynamické souhrny filtrovaných dokladů."]},{"version":"3.2.1","date":"2026-11-28","changes":["Sjednocení obrazovek a přeuspořádání Správy."]},{"version":"3.2.0","date":"2026-11-28","changes":["Doklady na prvním místě a světlejší tmavý režim."]}]
 }

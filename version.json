@@ -1,17 +1,18 @@
 {
-  "version": "3.0.3",
+  "version": "3.1.0",
   "date": "2026-11-28",
-  "title": "Oprava vykreslení dokladů",
+  "title": "Kompaktní přehled a upozornění",
   "changes": [
-    "Opravena chyba, která přerušila vykreslení dříve, než se karty dokladů vložily do skupin.",
-    "Aktivní a expirované doklady nyní zůstávají napojené na původní vykreslovací logiku.",
-    "Souhrnné prvky potřebné pro aktualizaci počtů zůstávají technicky zachované, ale v novém rozhraní jsou skryté."
+    "Přehled archivu je kompaktní, bez vodorovného posouvání; na mobilu zobrazuje údaje v mřížce 2 × 2.",
+    "Počet a popisek končících záruk používají hodnotu nastavenou ve Správě v části Upozornění na záruky.",
+    "Na úvodní obrazovku se vrátil přehled aktivních reklamací spolu s končícími zárukami.",
+    "Karty upozornění otevřou odpovídající část obrazovky Termíny."
   ],
   "history": [
-    {"version":"3.0.3","date":"2026-11-28","changes":["Opraveno přerušené vykreslení karet dokladů.","Zachovány interní souhrnné prvky používané funkcí render."]},
-    {"version":"3.0.2","date":"2026-11-28","changes":["Doplněno opakované vykreslení seznamu dokladů."]},
-    {"version":"3.0.1","date":"2026-11-28","changes":["Doplněna navigace Zpět a seznam dokladů na Přehled."]},
+    {"version":"3.1.0","date":"2026-11-28","changes":["Kompaktní statistiky 2 × 2 bez posouvání.","Dynamická hranice končících záruk.","Návrat reklamací na Přehled."]},
+    {"version":"3.0.3","date":"2026-11-28","changes":["Opraveno vykreslení karet dokladů."]},
+    {"version":"3.0.1","date":"2026-11-28","changes":["Doplněna navigace Zpět a seznam dokladů."]},
     {"version":"3.0.0","date":"2026-11-28","changes":["Nová navigační architektura aplikace."]},
-    {"version":"2.7.7","date":"2026-11-06","changes":["Sjednocení světlého, tmavého a systémového režimu."]}
+    {"version":"2.7.7","date":"2026-11-06","changes":["Sjednocení vzhledu aplikace."]}
   ]
 }

@@ -1,19 +1,5 @@
 {
-  "version": "3.2.0",
-  "date": "2026-11-28",
-  "title": "Doklady na prvním místě a světlejší tmavý režim",
-  "changes": [
-    "Uložené doklady jsou na Přehledu umístěné hned pod tlačítkem Přidat nový doklad.",
-    "Pozornost je nový klidný jednořádkový souhrn záruk a reklamací.",
-    "Přehled archivu je zmenšený na kompaktní lištu bez duplicitního údaje o končících zárukách.",
-    "Na obrazovce Termíny je doplněno tlačítko Zpět.",
-    "Spodní navigace má čtyři položky: Přehled, Přidat, Termíny a Správa.",
-    "Tmavý režim používá světlejší antracitové plochy, měkčí kontrast a světlejší petrolejové ovládací prvky."
-  ],
-  "history": [
-    {"version":"3.2.0","date":"2026-11-28","changes":["Doklady přesunuty nahoru.","Kompaktní Pozornost a Archiv.","Zpět z Termínů.","Světlejší tmavý režim."]},
-    {"version":"3.1.0","date":"2026-11-28","changes":["Dynamické upozornění na záruky a návrat reklamací."]},
-    {"version":"3.0.3","date":"2026-11-28","changes":["Opraveno vykreslení dokladů."]},
-    {"version":"2.7.7","date":"2026-11-06","changes":["Sjednocení vzhledu aplikace."]}
-  ]
+ "version":"3.2.1","date":"2026-11-28","title":"Sjednocení obrazovek a přehlednější Správa",
+ "changes":["Sjednocené šířky a vycentrování kontejnerů na Přehledu, Termínech a ve Správě.","Nadpisy Termíny a Správa jsou vlevo, tlačítko Zpět vpravo.","Upozornění na záruky je samostatně nad Data a zálohování.","Volba vzhledu je kompaktní jednořádková karta.","Odstraněna duplicitní informace o aplikaci a tlačítko Co je nového."],
+ "history":[{"version":"3.2.1","date":"2026-11-28","changes":["Sjednocení rozměrů.","Nové záhlaví obrazovek.","Přeuspořádání Správy.","Odstranění duplicit aplikace."]},{"version":"3.2.0","date":"2026-11-28","changes":["Doklady přesunuty nahoru.","Světlejší tmavý režim."]},{"version":"3.1.0","date":"2026-11-28","changes":["Dynamické upozornění na záruky a reklamace."]}]
 }

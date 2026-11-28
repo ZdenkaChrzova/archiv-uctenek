@@ -1,109 +1,28 @@
 {
-  "version": "2.7.7",
-  "date": "2026-11-06",
-  "title": "Sjednocení režimu Podle zařízení",
+  "version": "3.0.0",
+  "date": "2026-11-28",
+  "title": "Nové přehledné rozhraní",
   "changes": [
-    "Režim Podle zařízení nyní používá přímo stejný světlý nebo tmavý motiv jako ruční volba.",
-    "Při tmavém nastavení zařízení je barevné rozložení totožné s režimem Tmavý.",
-    "Změna systémového vzhledu se projeví automaticky bez restartu aplikace."
+    "Hlavní obrazovka byla rozdělena na Přehled, Doklady, Termíny a Správu.",
+    "Zálohování, Koš, úložiště, vzhled a informace o verzi jsou nově na obrazovce Správa.",
+    "Na mobilu je dostupná pevná spodní navigace s rychlým přidáním dokladu.",
+    "Stávající doklady, přílohy, OCR, záruky a reklamace zůstávají zachované."
   ],
   "history": [
+    {
+      "version": "3.0.0",
+      "date": "2026-11-28",
+      "changes": [
+        "Nová navigační architektura aplikace.",
+        "Samostatné obrazovky Přehled, Doklady, Termíny a Správa.",
+        "Přesunutí záloh, Koše, úložiště, vzhledu a verzí do Správy."
+      ]
+    },
     {
       "version": "2.7.7",
       "date": "2026-11-06",
       "changes": [
-        "Režim Podle zařízení nyní používá přímo stejný světlý nebo tmavý motiv jako ruční volba.",
-        "Při tmavém nastavení zařízení je barevné rozložení totožné s režimem Tmavý.",
-        "Změna systémového vzhledu se projeví automaticky bez restartu aplikace."
-      ]
-    },
-    {
-      "version": "2.7.6",
-      "date": "2026-11-06",
-      "changes": [
-        "Zvýšen kontrast počítadla u Nejbližších konců záruk.",
-        "Přepracováno pole pro výběr souboru v Importu zálohy.",
-        "Odstraněny zbývající bílé plochy v tmavém a systémovém režimu.",
-        "Upraveny světlé ikony, upozornění, stavové štítky a validační zprávy."
-      ]
-    },
-    {
-      "version": "2.7.5",
-      "date": "2026-11-06",
-      "changes": [
-        "Zvýšen kontrast sekcí Reklamace a Přehled archivu v tmavém režimu.",
-        "Statistické karty v přehledu archivu mají tmavé pozadí a světlé texty.",
-        "Zvýrazněny štítky 1. krok a číslo verze v hlavičce.",
-        "Zúžen přepínač barevného režimu.",
-        "Doplněna jednotná kontrastní paleta pro tmavý a systémový režim."
-      ]
-    },
-    {
-      "version": "2.7.3",
-      "date": "2026-11-06",
-      "changes": [
-        "Sjednoceny rozměry a zarovnání hlavních panelů.",
-        "Zmenšeny mezery mezi sekcemi na mobilní obrazovce.",
-        "Tlačítko Koš má klidnější a méně dominantní vzhled.",
-        "Zvýrazněny názvy dokladů, prodejci a částky.",
-        "V tmavém režimu byly zjemněny rámečky a stíny karet."
-      ]
-    },
-    {
-      "version": "2.7.2",
-      "date": "2026-11-06",
-      "changes": [
-        "Zúžen přepínač světlého, tmavého a systémového režimu.",
-        "Tmavý režim má upravenou antracitovou paletu a vyšší kontrast.",
-        "Zvýrazněny hlavní nadpisy a zesvětleny doprovodné texty.",
-        "Opraveno sbalování aktivních a expirovaných dokladů."
-      ]
-    },
-    {
-      "version": "2.6.1",
-      "date": "2026-11-06",
-      "changes": [
-        "Opraveno tlačítko Rozumím v přehledu novinek.",
-        "Opraven křížek pro zavření okna s novinkami.",
-        "Opraveno tlačítko Připomenout později a ovládání historie verzí."
-      ]
-    },
-    {
-      "version": "2.6.0",
-      "date": "2026-11-06",
-      "changes": [
-        "Automatická kontrola nové verze.",
-        "Oznámení s přehledem změn.",
-        "Řízená aktualizace service workeru.",
-        "Historie verzí v aplikaci."
-      ]
-    },
-    {
-      "version": "2.5.6",
-      "date": "2026-11-06",
-      "changes": [
-        "Export termínu aktivní reklamace do kalendáře."
-      ]
-    },
-    {
-      "version": "2.5.5",
-      "date": "2026-11-06",
-      "changes": [
-        "Přehledné stažení a uložení kalendářové události."
-      ]
-    },
-    {
-      "version": "2.5.3",
-      "date": "2026-11-06",
-      "changes": [
-        "Export konce záruky do kalendáře."
-      ]
-    },
-    {
-      "version": "2.5.0",
-      "date": "2026-11-06",
-      "changes": [
-        "Upozornění na blížící se konec záruky."
+        "Sjednocení světlého, tmavého a systémového režimu."
       ]
     }
   ]

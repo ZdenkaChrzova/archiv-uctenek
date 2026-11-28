@@ -1,15 +1,16 @@
 {
-  "version": "3.0.2",
+  "version": "3.0.3",
   "date": "2026-11-28",
-  "title": "Obnovení obsahu seznamu dokladů",
+  "title": "Oprava vykreslení dokladů",
   "changes": [
-    "Po přesunutí seznamu na úvodní obrazovku se doklady z databáze znovu vykreslí.",
-    "Skupiny Aktivní doklady a Expirované doklady obnoví svůj uložený stav a zobrazí obsah.",
-    "Zachováno tlačítko Zpět ze Správy a kompletní navigace verze 3.0.1."
+    "Opravena chyba, která přerušila vykreslení dříve, než se karty dokladů vložily do skupin.",
+    "Aktivní a expirované doklady nyní zůstávají napojené na původní vykreslovací logiku.",
+    "Souhrnné prvky potřebné pro aktualizaci počtů zůstávají technicky zachované, ale v novém rozhraní jsou skryté."
   ],
   "history": [
-    {"version":"3.0.2","date":"2026-11-28","changes":["Opraveno prázdné zobrazení Aktivních a Expirovaných dokladů.","Doplněno opakované vykreslení po sestavení nového rozhraní."]},
-    {"version":"3.0.1","date":"2026-11-28","changes":["Doplněna navigace Zpět ze Správy.","Obnoven seznam dokladů na Přehledu."]},
+    {"version":"3.0.3","date":"2026-11-28","changes":["Opraveno přerušené vykreslení karet dokladů.","Zachovány interní souhrnné prvky používané funkcí render."]},
+    {"version":"3.0.2","date":"2026-11-28","changes":["Doplněno opakované vykreslení seznamu dokladů."]},
+    {"version":"3.0.1","date":"2026-11-28","changes":["Doplněna navigace Zpět a seznam dokladů na Přehled."]},
     {"version":"3.0.0","date":"2026-11-28","changes":["Nová navigační architektura aplikace."]},
     {"version":"2.7.7","date":"2026-11-06","changes":["Sjednocení světlého, tmavého a systémového režimu."]}
   ]

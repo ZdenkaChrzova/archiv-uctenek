@@ -1,19 +1,25 @@
-MyLife Manager v1.8.3 – Smluvní osoby ve formulářích
+MyLife Manager v1.8.4 – mobilní aktualizační protokol
 
-Doplněno:
-- Banky a účty: Název účtu + Majitel účtu,
-- Investice a spoření: Majitel účtu / smlouvy,
-- Hypotéky a úvěry: Dlužník + Spoludlužník,
-- Pojištění: Pojistník + Pojištěný / pojištěný majetek,
-- Smlouvy a předplatné: Smlouva vedena na.
+Oprava:
+- verzovaná registrace service workeru,
+- automatická kontrola nové verze při každém otevření aplikace,
+- jednorázové obnovení po převzetí nové verze,
+- verzované odkazy na app.js, styles.css a manifest,
+- nová PWA cache mylife-v1.8.4-1.
 
-Stávající pole Vlastník u nemovitostí a vozidel a Držitel u dokladů zůstávají beze změny.
-Stará data zůstávají zachována; nová pole jsou u existujících položek prázdná k ručnímu doplnění.
+Aktualizační protokol pro každou další verzi:
+1. Zvýšit VERSION v app.js.
+2. Doplnit historii a Co je nového.
+3. Zvýšit verze app.js, styles.css, manifestu a service workeru.
+4. Změnit CACHE_VERSION.
+5. Ověřit registration.update(), skipWaiting() a clients.claim().
+6. Ověřit automatické Co je nového ve webové i mobilní PWA.
 
-Datové schéma: 14 beze změny
-PWA cache: mylife-v1.8.3-1
+Na GitHubu nahraďte:
+- app.js
+- index.html
+- styles.css
+- service-worker.js
+- manifest.webmanifest
 
-Na GitHubu nahraďte app.js, index.html, styles.css a service-worker.js.
-Ostatní soubory ponechte beze změny.
-
-GitHub popisek: v1.8.3 Smluvní osoby ve formulářích
+GitHub popisek: v1.8.4 Mobilní aktualizační protokol
